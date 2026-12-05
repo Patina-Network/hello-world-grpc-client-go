@@ -1,5 +1,5 @@
 /**
- * See https://github.com/Patina-Network/hello-world-grpc-client-go/blob/main/.github/scripts/src/test/index.ts
+ * See https://github.com/Patina-Network/hello-world-grpc-client-go/blob/main/.ci/scripts/src/test/index.ts
  * for test exclusion usages.
  */
 
